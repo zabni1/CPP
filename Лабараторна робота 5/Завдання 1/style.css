@@ -1,0 +1,364 @@
+@font-face {
+  font-family: 'Arimo';
+  src: url('fonts/ArimoRegular.ttf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+*{
+    margin: 0;
+}
+
+body {
+    background-color: white;
+    font-family: 'Arimo',  sans-serif;
+    width: 100%;
+    font-size: 100%;
+}
+
+main{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: 1192px;
+    height: 736px;
+    margin: 0 auto;
+    background-color: #3a4965;
+    color: #484848;
+}
+
+.content{
+    position: relative;
+    display: flex;
+    background-color: white;
+    height: 680px;
+    width: 1140px;
+    margin: 0 auto;
+    top: 24px;
+}
+
+table {
+    border-collapse: collapse; 
+    width: 100%;
+    
+}   
+
+th, td {
+    text-align: left;
+    text-transform: uppercase;
+    color: #484848;
+    border-right: 2px solid #cfcfcf;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+
+th {
+    color: white;
+    text-transform: uppercase;
+}
+
+
+tr:nth-child(1) th:nth-child(1){
+    width: 310px;
+    height: 0px;
+}
+
+
+tr:nth-child(1) th:nth-child(1) ul{
+    justify-content: center;
+    text-align: center;
+    color: #484848;
+    position: relative;
+    margin: 0 auto;
+    top: 28px;
+}
+
+tr:nth-child(1) th:nth-child(1) li:nth-child(1){
+    font-size: 18px;
+    font-weight: bold;
+}
+    
+
+tr:nth-child(1) th:nth-child(1) li:nth-child(2){
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+tr:nth-child(1) th:nth-child(2){
+    background-color: #89c331;
+    font-size: 24px;
+    font-weight: bold;
+    height: 70px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    width: 277px;
+    border: none;
+    text-align: left;
+}
+
+tr:nth-child(1) th:nth-child(3){
+    background-color: #f04a56;
+    height: 70px;
+    text-align: center;
+    font-size: 30px;
+    width: 277px;
+    font-weight: bold;
+    border: none;
+}
+
+tr:nth-child(1) th:nth-child(4){
+    background-color: #20807c;
+    height: 70px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    width: 277px;
+    border: none;
+    border-right: 1px solid #20807c;
+}
+
+tr:nth-child(2) th:nth-child(1){
+    height: 86px;
+}
+
+tr:nth-child(2) th:nth-child(1) ul{
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    color: #484848;
+    align-items: center;
+    top: 10px;
+}
+
+tr:nth-child(2) th:nth-child(1) ul li:nth-child(1){
+    font-size: 60px; 
+   
+}
+
+tr:nth-child(2) th:nth-child(1) ul li:nth-child(2){
+    font-size: 24px; 
+    text-align: left;
+    
+}
+
+tr:nth-child(2) th:nth-child(1) ul li:nth-child(2) span{
+    font-size: 18px; 
+    text-align: left;
+}
+
+
+tr:nth-child(2) th:nth-child(2) ul{
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    color: #484848;
+    align-items: center;
+    top: 10px;
+}
+
+tr:nth-child(2) th:nth-child(2) ul li:nth-child(1){
+    font-size: 60px; 
+   
+}
+
+tr:nth-child(2) th:nth-child(2) ul li:nth-child(2){
+    font-size: 24px; 
+    text-align: left;
+    
+}
+
+tr:nth-child(2) th:nth-child(2) ul li:nth-child(2) span{
+    font-size: 18px; 
+    text-align: left;
+}
+
+
+tr:nth-child(2) th:nth-child(3) ul{
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    color: #484848;
+    align-items: center;
+    top: 10px;
+}
+
+tr:nth-child(2) th:nth-child(3) ul li:nth-child(1){
+    font-size: 60px; 
+   
+}
+
+tr:nth-child(2) th:nth-child(3) ul li:nth-child(2){
+    font-size: 24px; 
+    text-align: left;
+    
+}
+
+tr:nth-child(2) th:nth-child(3) ul li:nth-child(2) span{
+    font-size: 18px; 
+    text-align: left;
+}
+
+tbody tr{
+    height: 69px;
+}
+
+tbody tr:nth-child(7){
+    height: 100px;
+}
+
+tbody tr td{
+    background-color: #f2f2f2;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-size: 16px;
+    padding: 25px;
+}
+
+
+tbody tr:nth-child(2) td{
+    background-color: #e3e3e3;
+}
+
+tbody tr:nth-child(4) td{
+    background-color: #e3e3e3;
+}
+
+tbody tr:nth-child(6) td{
+    background-color: #e3e3e3;
+}
+
+tbody tr:nth-child(7) td:nth-child(1){
+    background-color: #dddddd;
+}
+
+
+tbody tr:nth-child(1) td:nth-child(1) ul{
+    display: flex;
+    gap: 5px;
+    margin: 0 auto;
+    padding: 0;
+    border: none;
+    list-style: none; 
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 0;
+    position: relative;
+    top: 7px;
+    
+}
+
+tbody tr:nth-child(2) td:nth-child(1) ul{
+    display: flex;
+    gap: 5px;
+    margin: 0 auto;
+    padding: 0;
+    border: none;
+    list-style: none; 
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 0;
+    position: relative;
+    top: 7px;
+}
+
+tbody tr:nth-child(3) td:nth-child(1) ul{
+    display: flex;
+    gap: 5px;
+    margin: 0 auto;
+    padding: 0;
+    border: none;
+    list-style: none; 
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 0;
+    position: relative;
+    top: 7px;
+}
+
+tbody tr:nth-child(4) td:nth-child(1) ul{
+    display: flex;
+    gap: 5px;
+    margin: 0 auto;
+    padding: 0;
+    border: none;
+    list-style: none; 
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 0;
+    position: relative;
+    top: 7px;
+}
+
+tbody tr:nth-child(5) td:nth-child(1) ul{
+    display: flex;
+    gap: 5px;
+    margin: 0 auto;
+    padding: 0;
+    border: none;
+    list-style: none; 
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 0;
+    position: relative;
+    top: 7px;
+}
+
+tbody tr:nth-child(6) td:nth-child(1) ul{
+    display: flex;
+    gap: 5px;
+    margin: 0 auto;
+    padding: 0;
+    border: none;
+    list-style: none; 
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 0;
+    position: relative;
+    top: 7px;
+}
+
+tbody tr td:nth-child(1) ul li{
+    font-size: 16px;
+}
+
+button{
+    width: 192px;
+    height: 49px;
+    color: white;
+    font-size: 16px;
+    text-transform: uppercase;
+    border-radius: 5px;
+    border: none;
+    border-bottom: 7px solid rgb(0,0,0,0.2);
+}
+
+tbody tr:nth-child(7) td:nth-child(1) button{
+    background-color: #484848;
+}
+
+tbody tr:nth-child(7) td:nth-child(2) button{
+    background-color: #89c331;
+}
+
+tbody tr:nth-child(7) td:nth-child(3) button{
+    background-color: #f04a56;
+}
+
+tbody tr:nth-child(7) td:nth-child(4) button{
+    background-color: #20807c;
+}

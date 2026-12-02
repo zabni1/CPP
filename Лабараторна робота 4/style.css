@@ -1,0 +1,344 @@
+
+*{
+    margin: 0;
+}
+
+body {
+    font-family: 'Verdana', sans-serif;
+    width: 100%;
+    font-size: 100%;
+    background-image: url('img/background.png');
+    background-size: 100% 100vh;
+    background-repeat: no-repeat; 
+}
+
+header {
+    background-color: rgb(0,0,0,0.5);
+    height: 54px;
+    width: 100%;
+}
+
+h1{
+    position: relative;
+    left: 78px;
+    top: 20px;
+    width: 80px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+h1:hover{
+    color: #3cb878;
+}
+
+
+.icons{
+    position: absolute;
+    right: 312px;
+    top: 10px; 
+    margin: 0 auto;
+    text-align: center;
+}
+
+.icon { 
+    width: 40px;
+    height: 40px;
+    background-image: url('img/icons.png');
+    background-repeat: no-repeat;
+    display: inline-block;
+    gap: 0px;
+}
+
+.icon:hover{
+    background-image: url('img/icons-hover.png');
+    margin: 0 auto;
+    padding: 0;
+}
+
+.icon-calculator {
+    background-position: 0 3px;
+}
+
+.icon-calculator:hover {
+    background-position: 1px 5px;
+}
+
+.icon-message {
+    background-position: -45px 3.15px; 
+}
+
+.icon-message:hover {
+    background-position: -44px 5.15px; 
+}
+
+.icon-compass {
+    background-position: -95px 3px;
+}
+
+.icon-compass:hover {
+    background-position: -94px 5px;
+}
+
+.log-sign{
+    position: absolute;
+    right: 77px;
+    font-size: 14px;
+    border-left: 1px solid #303030;
+    height: 17px;
+    padding-left: 20px;
+
+}
+
+.log-sign span{
+    color: white;
+
+}
+
+.log-sign a{
+    color: #368268;
+    text-decoration: none;
+}
+
+.form{
+    position: relative;
+    display: flex;
+    width: 444px;
+    height: 586px;
+    border-radius: 12px;
+    background-color: white;
+    top: 65px;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.sign{
+    position: absolute;
+    width: 322px;
+    top: 28px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+.square{
+    position: absolute;
+    top: 28px;
+    left: 0px;
+    background-color: #3cb878;
+    width: 18px;
+    height: 18px;
+    justify-content: left;
+
+}
+
+.sign-up{
+    font-size: 20px;
+}
+
+.sign li a{
+    text-decoration: none;
+    color: #3cb878;
+    font-size: 14px; 
+}
+
+.buttons{
+    position: absolute;
+    width: 322px;
+    top: 63px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.buttons button{
+    width: 157px;
+    height: 46px;
+    border: none;
+    border-radius: 3px;
+}
+
+.btn-facebook {
+    display: inline-flex;
+    align-items: center;
+    background-color: #2d60b3; 
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-facebook svg {
+    padding: 12px 10px;
+    font-size: 15px;
+    position: relative;
+}
+
+.btn-facebook .fb-text {
+    padding: 2px 18px;
+    font-weight: 16px;
+    letter-spacing: 0.5px;
+    border-left: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.btn-google {
+    display: inline-flex;
+    align-items: center;
+    background-color: #df4a32; 
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-google svg {
+    padding: 12px 10px;
+    font-size: 15px;
+    position: relative;
+    
+}
+
+.btn-google .gg-text {
+    padding: 2px 18px;
+    font-weight: 16px;
+    letter-spacing: 0.5px;
+    border-left: 1px solid rgba(255, 255, 255, 0.15); 
+}
+
+.or{
+    position: absolute;
+    width: 322px;
+    top: 138px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.line{
+    width: 135px;
+    background-color: #eaeaea;
+    height: 1px;
+    margin-top: 8px;
+}
+
+.or span{
+    font-size: 14px;
+    color: #848484;
+}
+
+.inputs{
+    position: absolute;
+    top: 168px;
+    width: 322px;
+    display: inline-block;
+    margin: 0 auto;
+    padding: 0;
+    
+}
+
+.inputs input[type="text"]{
+    width: 322px;
+    height: 44px;
+    margin-top: 9px;
+    border-radius: 8px;
+    border: 1px solid #eaeaea;
+    padding-left: 10px;
+}
+
+.inputs input[type="text"]:focus{
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2); 
+    outline: 1px solid #eaeaea;
+}
+
+.inputs input[type="text"]::placeholder{
+    color: #bebebe;
+    font-size: 14px;
+}
+
+.inputs input[type="checkbox"]{
+    margin-top: 33px;
+}
+
+.checkbox{
+    position: relative;
+    font-size: 1.65em;
+    color: #222;
+    display: block;
+}
+
+.checkbox input{
+    position: relative;
+    height: 0;
+    width: 0;
+    cursor: pointer;
+}
+
+.checkbox input:checked ~ .check{
+    background-color: white;
+    border-color: transparent;
+    border: 1px solid #e7e7e7;
+
+}
+
+.check{
+    position: absolute;
+    height: 14px;
+    width: 4px;
+    border: 1px solid #e7e7e7;
+    border-radius: 2px;
+    top: 19px;
+    left: 0;
+
+}
+
+.check::after{
+    content: "";
+    position: absolute;
+    width: 3px;
+    height: 6px;
+    border: 1px solid #3cb878;
+    border-width: 0 3px 3px 0;
+    left: 5px;
+    top: 1px;
+    transform: rotate(45deg) scale(0);
+
+}
+
+.checkbox input:checked ~ .check::after{
+    transform: rotate(45deg) scale(1);
+}
+
+.form span{
+    font-size: 14px;
+    padding-left: 10px;
+}
+
+.form span a{
+    text-decoration: none;
+    color: #3cb878;
+}
+
+.form span a:hover{
+    text-decoration: underline;
+}
+
+.create{
+    position: absolute;
+    top: 506px;
+    width: 322px;
+    height: 46px;
+    background-color: #3cb878;
+    border-radius: 4px;
+    border: none;
+    color: white;
+    font-size: 16px;
+}
+
